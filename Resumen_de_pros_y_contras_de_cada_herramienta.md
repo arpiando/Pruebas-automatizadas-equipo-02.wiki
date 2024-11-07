@@ -2,7 +2,7 @@
 
 | Pros | Contras |
 |------|---------|
-| Soporte múltiple: Compatible con Chrome, Edge, Firefox y Safari. | Recursos: Mayor consumo en pruebas paralelas. |
+| Soporte múltiple: Compatible con Chrome, Edge, Firefox y Safari. | Recursos: Mayor consumo de memoria en pruebas paralelas. |
 | API intuitiva: Documentación extensa y comunidad activa. | Aprendizaje: Curva de aprendizaje por múltiples funcionalidades. | 
 |  | Móviles: Se requiere configuración adicional para realizar pruebas en móviles. |
 
