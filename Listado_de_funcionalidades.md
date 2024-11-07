@@ -6,3 +6,6 @@
 | Crear publicación | Crear una publicación para publicarla en el sitio web o blog. |
 | Editar publicación | Editar una publicación para corregir o actualizar información. |
 |  |  |
+|  |  |
+|  |  |
+|  |  |
