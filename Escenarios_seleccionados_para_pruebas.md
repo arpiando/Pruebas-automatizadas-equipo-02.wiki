@@ -1,0 +1,7 @@
+## Escenarios de prueba
+
+| Identificador          | Descripción  | Funcionalidad asociada |
+|------------------------|--------------|------------------------|
+| E001 | Autenticarse con un usuario valido y existente en el sistema. | Iniciar sesión |
+| E002 | Autenticarse con un usuario invalido o inexistente en el sistema. | Iniciar sesión |
+| E003 | Crear una publicación con datos validos. | Crear publicación |
