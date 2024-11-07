@@ -4,7 +4,7 @@
 |------|---------|
 | Soporte múltiple: Compatible con Chrome, Edge, Firefox y Safari. | Recursos: Mayor consumo de memoria en pruebas paralelas. |
 | API intuitiva: Documentación extensa y comunidad activa. | Aprendizaje: Curva de aprendizaje por múltiples funcionalidades. | 
-|  | Móviles: Se requiere configuración adicional para realizar pruebas en móviles. |
+| Captura de pantalla: Documentación visual de los resultados de las pruebas ejecutadas. | Móviles: Se requiere configuración adicional para realizar pruebas en móviles. |
 
 ## Kraken
 
