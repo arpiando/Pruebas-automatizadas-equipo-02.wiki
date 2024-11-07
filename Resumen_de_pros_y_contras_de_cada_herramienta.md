@@ -12,6 +12,6 @@
 |------|---------|
 | Investigación: Framework de código abierto para equipos especializados | Comunidad reducida: Menos recursos y soporte disponibles. | 
 | Multidispositivo: Pruebas en varios dispositivos. | Compatibilidad restringida: Menos versátil en navegadores y entornos. |
-|  |  |
+| Interfaces móviles: Útil para pruebas de interfaces, especialmente en dispositivos móviles. |  |
 
 En resumen, ambas tienen ventajas claras según el contexto. Por ejemplo, si las pruebas están más orientadas a entornos web y multiplataforma, Playwright es una excelente elección. Mientras que si las pruebas requieren simulaciones específicas en dispositivos móviles y menos demanda de soporte y comunidad, Kraken puede ser una opción adecuada.
