@@ -11,3 +11,4 @@
 | Editar miembro | Editar un miembro para corregir o actualizar información. |
 | Crear página | Crear una página para publicarla en el sitio web o blog. |
 | Editar página | Editar una página para corregir o actualizar información. |
+| Editar perfil | Editar perfil de administrador para corregir o actualizar información. |
