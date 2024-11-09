@@ -9,3 +9,5 @@
 | Editar tag | Editar una etiqueta para corregir o actualizar información. |
 | Crear miembro | Crear y gestionar miembros con distintos roles para controlar los permisos de acceso de cada uno en función de su rol. |
 | Editar miembro | Editar un miembro para corregir o actualizar información. |
+| Crear página | Crear una página para publicarla en el sitio web o blog. |
+| Editar página | Editar una página para corregir o actualizar información. |
