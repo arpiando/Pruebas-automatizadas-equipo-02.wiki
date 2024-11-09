@@ -1,4 +1,4 @@
-## Escenarios de prueba
+## Escenarios de prueba - Playwright
 
 | Identificador          | Descripción  | Funcionalidad asociada |
 |------------------------|--------------|------------------------|
