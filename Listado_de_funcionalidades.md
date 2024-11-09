@@ -6,6 +6,6 @@
 | Crear publicación | Crear una publicación para publicarla en el sitio web o blog. |
 | Editar publicación | Editar una publicación para corregir o actualizar información. |
 | Crear tag | Crear tags o etiquetas para que las publicaciones puedan asociarse a éstas. |
+| Editar tag | Editar una etiqueta para corregir o actualizar información. |
 | Crear miembro | Crear y gestionar miembros con distintos roles para controlar los permisos de acceso de cada uno en función de su rol. |
-|  |  |
-|  |  |
+| Editar miembro | Editar un miembro para corregir o actualizar información. |
