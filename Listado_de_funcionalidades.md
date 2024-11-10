@@ -12,3 +12,7 @@
 | Crear página | Crear una página para publicarla en el sitio web o blog. |
 | Editar página | Editar una página para corregir o actualizar información. |
 | Editar perfil | Editar perfil de administrador para corregir o actualizar información. |
+| Previsualizar página | Permitir a los usuarios ver cómo se verá la página antes de publicarla o actualizarla. |
+| Previsualizar post | Permitir a los usuarios ver cómo se verá el post antes de publicarlo o actualizarlo. |
+| Despublicar página | Permitir retirar una página del sitio web, de modo que deje de estar visible para los lectores. |
+| Despublicar post | Permitir retirar un post del sitio web, de modo que deje de estar visible para los lectores. |
