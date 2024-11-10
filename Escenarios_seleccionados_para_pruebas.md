@@ -2,7 +2,7 @@
 
 | Número de escenario de prueba | Identificador del escenario de prueba   | Descripción  | Funcionalidad asociada |
 |--------|------------------------|--------------|------------------------|
-| 1 | E001 | Autenticarse con un usuario valido y existente en el sistema. | Iniciar sesión |
+| 1 | LP001 | Autenticarse con un usuario valido y existente en el sistema. | Iniciar sesión |
 | 2 | BC001 | Cambiar exitosamente la temática de fondo de la interfaz de usuario de oscuro a blanco o de blanco a oscuro. | Cambiar temática de fondo |
 | 3 | CP001 | Publicar un post exitosamente con datos. | Publicar publicación |
 | 4 | CP002 | Crear exitosamente un borrador de publicación con datos. | Crear publicación |
