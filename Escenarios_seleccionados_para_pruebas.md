@@ -9,11 +9,11 @@
 | 5 | MP001 | Editar una publicación con datos válidos. | Editar publicación |
 | 6 | MP002 | Despublicar exitosamente un post, ocultándolo del público mientras se conserva en el sistema. | Despublicar post |
 | 7 | PP001 | Previsualizar un post antes de publicarlo o actualizarlo para contemplar cómo lo observarían los lectores. | Previsualizar post |
-| 8 | CP001 | Publicar una página exitosamente con datos. | Publicar página |
-| 9 | CP002 | Crear exitosamente un borrador de página con datos. | Crear página |
-| 10 | MP001 | Editar una página con datos válidos. | Editar página |
-| 11 | MP002 | Despublicar exitosamente una página, ocultándola del público mientras se conserva en el sistema. | Despublicar página |
-| 12 | PP001 | Previsualizar una página antes de publicarla o actualizarla para contemplar cómo la observarían los lectores. | Previsualizar página |
+| 8 | CPA001 | Publicar una página exitosamente con datos. | Publicar página |
+| 9 | CPA002 | Crear exitosamente un borrador de página con datos. | Crear página |
+| 10 | MPA001 | Editar una página con datos válidos. | Editar página |
+| 11 | MPA002 | Despublicar exitosamente una página, ocultándola del público mientras se conserva en el sistema. | Despublicar página |
+| 12 | PPA001 | Previsualizar una página antes de publicarla o actualizarla para contemplar cómo la observarían los lectores. | Previsualizar página |
 | 13 | CM001 | Crear exitosamente un miembro con datos válidos. | Crear miembro |
 | 14 | CM002 | Intentar crear un miembro con datos inválidos. | Crear miembro |
 | 15 | MM001 | Editar exitosamente un miembro con datos válidos. | Editar miembro |
