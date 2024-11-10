@@ -16,7 +16,7 @@
 | 12 | PP001 | Previsualizar una página antes de publicarla o actualizarla para contemplar cómo la observarían los lectores. | Previsualizar página |
 | 13 | CM001 | Crear exitosamente un miembro con datos válidos. | Crear miembro |
 | 14 | CM002 | Intentar crear un miembro con datos inválidos. | Crear miembro |
-| 15 | MM002 | Editar exitosamente un miembro con datos válidos. | Editar miembro |
+| 15 | MM001 | Editar exitosamente un miembro con datos válidos. | Editar miembro |
 | 16 | CE001 | Crear exitosamente una etiqueta con datos válidos. | Crear tag |
 | 17 | CE002 | Intentar crear una etiqueta con datos inválidos. | Crear tag |
 | 18 | ME002 | Editar exitosamente una etiqueta con datos válidos. | Editar tag |
