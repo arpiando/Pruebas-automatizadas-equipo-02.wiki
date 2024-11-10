@@ -20,5 +20,5 @@
 | 16 | CE001 | Crear exitosamente una etiqueta con datos válidos. | Crear tag |
 | 17 | CE002 | Intentar crear una etiqueta con datos inválidos. | Crear tag |
 | 18 | ME002 | Editar exitosamente una etiqueta con datos válidos. | Editar tag |
-| 19 | MP001 | Editar exitosamente perfil de administrador con datos válidos. | Editar perfil |
-| 20 | MP002 | Intento de modificación del perfil de administrador con datos inválidos. | Editar perfil |
+| 19 | MPR001 | Editar exitosamente perfil de administrador con datos válidos. | Editar perfil |
+| 20 | MPR002 | Intento de modificación del perfil de administrador con datos inválidos. | Editar perfil |
