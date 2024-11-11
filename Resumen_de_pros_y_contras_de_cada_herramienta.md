@@ -10,7 +10,7 @@
 
 | Pros | Contras |
 |------|---------|
-| Investigación: Framework de código abierto para equipos especializados | Comunidad reducida: Menos recursos y soporte disponibles. | 
+| Investigación: Framework de código abierto para equipos especializados | Comunidad reducida: Menos recursos y soporte disponibles. Poco estable y difícil de trabajar. Difícil de instalar y de mantener estable | 
 | Multidispositivo: Pruebas en varios dispositivos. | Compatibilidad restringida: Menos versátil en navegadores y entornos. |
 | Interfaces móviles: Útil para pruebas visuales, especialmente en dispositivos móviles. | Interfaz de la herramienta: Funcionalidades de usuario más básicas. |
 
