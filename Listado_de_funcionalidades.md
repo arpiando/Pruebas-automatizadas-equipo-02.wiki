@@ -18,3 +18,4 @@
 | Previsualizar post | Permitir a los usuarios ver cómo se verá el post antes de publicarlo o actualizarlo. |
 | Despublicar página | Permitir retirar una página del sitio web, de modo que deje de estar visible para los lectores. |
 | Despublicar post | Permitir retirar un post del sitio web, de modo que deje de estar visible para los lectores. |
+| Cambiar temática de fondo | Permitir a los usuarios personalizar la apariencia de la aplicación con tema oscuro o claro. |
