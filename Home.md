@@ -9,3 +9,10 @@
 ## Resumen de pros y contras de cada herramienta
 
 ### [Resumen de pros y contras de cada herramienta](Resumen_de_pros_y_contras_de_cada_herramienta)
+
+## Estrategias actualizadas - Semana 6
+
+### [Enlace estrategia 1](https://docs.google.com/document/d/1-AJHRvE5S1lunDL2c8e6hSuihr0nz6gH/edit?usp=drive_link&ouid=114891908188807229016&rtpof=true&sd=true)
+### [Enlace estrategia 2d](https://docs.google.com/document/d/1fBeizEb1riV0ofRf1jI-BMbCvvbfIx4j/edit?usp=drive_link&ouid=114891908188807229016&rtpof=true&sd=true)
+
+
