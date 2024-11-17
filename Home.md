@@ -20,3 +20,7 @@
 ## Sistema de registro de incidencias - Semana 6
 
 ### [Enlace al sistema de registro de incidencias](https://github.com/arpiando/Pruebas-automatizadas-equipo-02/issues)
+
+## Video - Semana 6
+
+### [Enlace al video]
