@@ -1,4 +1,4 @@
-## Listado de funcionalidades
+## Listado de funcionalidades - Versión rc (5.96.0)
 
 | Funcionalidad         | Descripción      |
 |------------------------|--------------|
@@ -19,3 +19,12 @@
 | Despublicar página | Permitir retirar una página del sitio web, de modo que deje de estar visible para los lectores. |
 | Despublicar post | Permitir retirar un post del sitio web, de modo que deje de estar visible para los lectores. |
 | Cambiar temática de fondo | Permitir a los usuarios personalizar la apariencia de la aplicación con tema oscuro o claro. |
+
+## Listado de funcionalidades - Versión base (4.5.0)
+
+| Funcionalidad         | Descripción      |
+|------------------------|--------------|
+| Crear miembro | Crear y gestionar miembros con distintos roles para controlar los permisos de acceso de cada uno en función de su rol. |
+| Editar miembro | Editar un miembro para corregir o actualizar información. |
+| Cambiar temática de fondo | Permitir a los usuarios personalizar la apariencia de la aplicación con tema oscuro o claro. |
+| Crear tag | Crear tags o etiquetas para que las publicaciones puedan asociarse a éstas. |
