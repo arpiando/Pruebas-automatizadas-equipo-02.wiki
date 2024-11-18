@@ -23,4 +23,4 @@
 
 ## Video - Semana 6
 
-### [Enlace al video]()
+### [Enlace al video](https://drive.google.com/file/d/1V0Ne-m6i2ZgZ9r-QFK9Kr0K40RLy6551/view?usp=drive_link)
