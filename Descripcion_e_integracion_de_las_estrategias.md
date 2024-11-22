@@ -2,9 +2,9 @@
 
 | Estrategia | Descripción   | Proceso de integración  |
 |--------|------------------------|--------------|
-| A-priori |  |  |
-| Pseudo-aleatorios |  |  |
-| Aleatorios |  |  |
+| A-priori | Consiste en definir un conjunto preestablecido de datos válidos y controlados antes de ejecutar las pruebas. Este conjunto tiene en cuenta el oráculo de la prueba y el esquema de generación de datos. |  |
+| Pseudo-aleatorios | Genera datos dinámicamente durante la ejecución de las pruebas, respetando un patrón o relación lógica entre los datos (esquema de generación). Los valores generados guardan coherencia, como nombres y correos electrónicos relacionados. También considera el oráculo de la prueba para garantizar la validez de los datos. |  |
+| Aleatorios | Genera datos completamente aleatorios sin restricciones o patrones predefinidos. Estos datos no tienen en cuenta el oráculo de la prueba ni relaciones entre los valores generados. |  |
 
 Para diseñar escenarios de pruebas que integren las tres estrategias mencionadas (pool de datos a-priori, pool de datos (pseudo) aleatorio dinámico y escenario aleatorio), es importante entender cómo se combinan estas estrategias para garantizar una cobertura robusta y eficiente en diferentes tipos de pruebas. A continuación, detallo cada estrategia, su propósito, y cómo se integran en los escenarios de pruebas:
 1. Pool de datos a-priori
