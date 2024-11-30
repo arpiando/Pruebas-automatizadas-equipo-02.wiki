@@ -14,7 +14,7 @@
 
 ## Enlace al video - Semana 8
 
-### [Video Semana 8](xxxxx)
+### [Video Semana 8](https://drive.google.com/file/d/1PPfZPJDWep5lLJOTJZk0UDe9Rl5dk5ea/view?usp=sharing)
 
 ## Resumen de pros y contras de cada herramienta
 
