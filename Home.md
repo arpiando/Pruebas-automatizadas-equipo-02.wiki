@@ -1,5 +1,9 @@
 # Semana 8
 
+## Enlace a la versión final de la estrategia
+
+### [Versión final de la estrategia](xxxx)
+
 ## Inventario de pruebas exploratorias
 
 ### [Inventario de pruebas exploratorias](xxxx)
