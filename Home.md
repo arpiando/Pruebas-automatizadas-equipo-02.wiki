@@ -2,7 +2,7 @@
 
 ## Enlace a la versión final de la estrategia
 
-### [Versión final de la estrategia](xxxx)
+### [Versión final de la estrategia](https://docs.google.com/document/d/1n3WQXDDI_qQrpQYxMLx_kq1wAJ4cgVVI/edit?usp=sharing&ouid=114891908188807229016&rtpof=true&sd=true)
 
 ## Inventario de pruebas exploratorias
 
