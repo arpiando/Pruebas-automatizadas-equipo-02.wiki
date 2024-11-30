@@ -14,8 +14,6 @@
 | Rápidas: Generan eventos a velocidad superior a humanos. | Eventos inválidos: Alta tasa de acciones sin sentido en la interfaz. |
 | Detectan casos raros: Encuentran secuencias poco probables para testers humanos. | Sin heurística: Carece de lógica para guiar la generación de eventos. |
 
-En resumen, la elección entre Pixelmatch y ResembleJS depende de las necesidades específicas de cada proyecto. Pixelmatch es ideal para implementaciones rápidas y simples, mientras que ResembleJS ofrece un análisis más profundo y flexible. Para proyectos pequeños se podría optar por Pixelmatch, ya que permite una integración rápida y eficiente, así como comparaciones de alto volumen. En el caso de requerir un análisis más detallado y mayor flexibilidad visual, se recomienda ResembleJS puesto a que proporciona mayor control, isualización avanzada y permite ignorar diferencias no críticas.
-
 ## Playwright
 
 | Pros | Contras |
