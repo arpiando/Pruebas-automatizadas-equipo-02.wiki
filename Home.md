@@ -6,7 +6,7 @@
 
 ## Inventario de pruebas exploratorias
 
-### [Inventario de pruebas exploratorias](xxxx)
+### [Inventario de pruebas exploratorias](https://docs.google.com/spreadsheets/d/1yUk86NXbt336tgpR3794UL09-osYHmEJ/edit?usp=sharing&ouid=114891908188807229016&rtpof=true&sd=true)
 
 ## Sistema de registro de incidencias - Semana 8
 
